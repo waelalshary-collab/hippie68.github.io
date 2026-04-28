@@ -1,4 +1,4 @@
-# How to self-host locally
+# waelalshary.github.io 
 
 On a computer, run a web server in a directory that has an index.html. For example, if you have installed python3:
 
